@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'BSD - Đơn vị hành chính VN (2025)',
-    'version': '19.0.1.0.0',
+    'version': '19.0.1.1.0',
     'category': 'Localization',
     'summary': 'Model dùng chung frm.vn.ward (Tỉnh/TP → Phường/Xã VN 2025) + nạp 3321 xã',
     'description': """
@@ -13,7 +13,8 @@ làm nguồn địa giới DÙNG CHUNG cho mọi sản phẩm Odoo của BSD (Sa
 Realty Pro, Parkone...). Tự nạp ~3321 phường/xã (NFC + mã) khi cài, khớp vào 34 tỉnh
 có sẵn trong ``res.country.state``.
 
-Cũng bổ sung trường **``res.partner.vn_ward_id``** (địa chỉ cấp xã) — các module sản phẩm
+Cũng bổ sung trường **``res.partner.vn_ward_id``** và **``res.company.vn_ward_id``** (địa chỉ cấp xã, form
+công ty cùng bố cục Quốc gia → Tỉnh/TP → Phường/Xã → Số nhà) — các module sản phẩm
 KHÔNG khai lại trường này, chỉ tham chiếu ``frm.vn.ward``.
 
 Tên model ``frm.vn.ward`` giữ theo Agrione (đã cắm sâu 15 model) để không phải refactor;
