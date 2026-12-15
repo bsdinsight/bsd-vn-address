@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'BSD - Đơn vị hành chính VN (2025)',
-    'version': '19.0.1.1.0',
+    'version': '19.0.1.1.1',
     'category': 'Localization',
     'summary': 'Model dùng chung frm.vn.ward (Tỉnh/TP → Phường/Xã VN 2025) + nạp 3321 xã',
     'description': """
